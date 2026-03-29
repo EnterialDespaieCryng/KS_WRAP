@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги — Ks_wrap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<body>
+ <nav class="navbar">
+    <div class="nav-island">
+        <a href="index.html" class="nav-item">Главная</a>
+        <div class="nav-logo">KS_WRAP</div>
+        <a href="services.html" class="nav-item active">Услуги</a> <!-- ЗДЕСЬ КЛАСС ACTIVE -->
+        <a href="contact.html" class="nav-item">Инфо</a>
+    </div>
+</nav>
+</nav>
+        </div>
+    </nav>
+    <main class="container">
+        <h1 style="text-align:center; color:#ffca28; margin-bottom:30px;">Наши услуги</h1>
+        <div class="grid-4">
+            <div class="card"><img src="audipolirrovka.png"><h4>Полировка</h4><p>от 15 000 ₽</p>Восстановление блеска и удаление микроцарапин с ЛКП.</div>
+            <div class="card"><img src="keramika.png"><h4>Керамика</h4><p>от 20 000 ₽</p>Нанесение твердого слоя керамики для долговременной защиты.</div>
+            <div class="card"><img src="himia.png"><h4>Химчистка салона</h4><p>от 12 000 ₽</p>Глубокая очистка кожи, ткани и пластика интерьера.</div>
+            <div class="card"><img src="motor.png"><h4>Детейлинг мотора</h4><p>от 5 000 ₽</p>Бережная чистка подкапотного пространства диэлектриком.</div>
+            <div class="card"><img src="Antidozd.png"><h4>Антидождь</h4><p>от 3 000 ₽</p>Покрытие стекол для идеальной видимости в любой ливень.</div>
+            <div class="card"><img src="izol.png"><h4>Шумоизоляция</h4><p>от 7 000 ₽</p>Полная тишина в салоне за счет премиальных материалов.</div>
+            <div class="card"><img src="seklo.png"><h4>Защита жидкое стекло</h4><p>от 8 000 ₽</p>Создание зеркального блеска и мощного гидрофобного эффекта.</div>
+            <div class="card"><img src="Vinil.png"><h4>Оклейка цветным винилом</h4><p>От 60 000</p>Оклейка кузова цветной виниловой пленкой</div>
+        <div id="imgModal" class="modal" onclick="this.style.display='none'">
+    <img class="modal-content" id="modalImg">
+</div>
+
+<script>
+    function openModal(src) {
+        const modal = document.getElementById('imgModal');
+        const modalImg = document.getElementById('modalImg');
+        modal.style.display = "flex";
+        modalImg.src = src;
+    }
+</script>
+    </main>
+</body>
+
+</html>

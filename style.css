@@ -1,0 +1,183 @@
+/* --- БАЗА --- */
+• { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { 
+    width: 100%; max-width: 100%; overflow-x: hidden; 
+    background-color: #1a1a1a; font-family: sans-serif; color: white; 
+}
+
+/* --- НАВИГАЦИЯ --- */
+.navbar { position: fixed; top: 20px; left: 0; right: 0; display: flex; justify-content: center; z-index: 1000; }
+.nav-island { 
+    background: rgba(0, 0, 0, 0.9); padding: 10px 25px; border-radius: 50px; 
+    border: 1px solid rgba(255, 255, 255, 0.2); display: flex; align-items: center; gap: 20px; 
+}
+.nav-item { 
+    color: #888; text-decoration: none; font-size: 11px; 
+    text-transform: uppercase; font-weight: bold; transition: 0.3s; /* Анимация цвета */
+}
+/* ВОТ ЭТОТ БЛОК ОТВЕЧАЕТ ЗА "ЗАГОРАНИЕ" МЕНЮ И ХОВЕР */
+.nav-item.active, .nav-item:hover { 
+    color: #ffca28; 
+}
+
+.nav-logo { color: #fff; font-weight: 900; font-size: 15px; padding: 0 15px; border-left: 1px solid #444; border-right: 1px solid #444; }
+
+/* --- КОНТЕЙНЕР --- */
+.container { max-width: 1100px; margin: 0 auto; padding: 100px 20px 50px; }
+
+/* --- УСЛУГИ (ФИКСИРУЕМ РАЗМЕР БЛОКОВ) --- */
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; width: 100%; }
+.card { 
+    background: #252525; border-radius: 20px; border: 1px solid #333; padding: 15px; text-align: center;
+    transition: all 0.3s ease; /* ВОТ ЭТО ОТВЕЧАЕТ ЗА АНИМАЦИЮ КАРТОЧЕК */
+}
+
+/* АНИМАЦИЯ НАВЕДЕНИЯ НА КАРТОЧКИ */
+.card:hover {
+    transform: translateY(-8px); /* Всплытие вверх */
+    border-color: #ffca28; /* Золотая рамка */
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3); /* Легкая тень */
+}
+
+
+/* ФИКС ДЛЯ ФОТО В УСЛУГАХ: теперь они не будут огромными */
+.card img {
+    width: 100% !important; 
+    height: 180px !important; 
+    object-fit: cover !important; 
+    border-radius: 12px;
+    margin-bottom: 15px;
+    cursor: pointer; /* Делаем кликабельным */
+}
+
+/* --- УМЕНЬШЕННЫЕ БЛОКИ КАРТЫ И ОТЗЫВОВ --- */
+/* --- КОРРЕКЦИЯ ОТСТУПА КОНТЕЙНЕРА (чтобы не было наложения) --- */
+.container { 
+    max-width: 1100px; 
+    margin: 0 auto; 
+    padding: 130px 20px 50px; /* Увеличили верхний отступ до 130px */
+}
+
+/* --- КНОПКИ СВЯЗИ (ИСПРАВЛЕНИЕ) --- */
+.contact-section {
+    text-align: center;
+    margin-bottom: 40px; /* Отступ перед картой */
+    padding: 25px;
+    background: #252525;
+    border-radius: 25px;
+    border: 1px solid #333;
+    width: 100%;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- ФИКС КАРТЫ И ОТЗЫВОВ (ЧТОБЫ НЕ СЖИМАЛИСЬ) --- */
+.contact-box {
+    position: relative;
+    width: 100%; 
+    max-width: 700px; 
+    height: 350px; /* Высота блоков */
+    border-radius: 20px; 
+    overflow: hidden; 
+    margin: 0 auto 30px; 
+    border: 1px solid #333;
+    background: #000; /* Фон пока грузится виджет */
+}
+
+/* ЭТОТ БЛОК ПРИНУДИТЕЛЬНО РАСТЯГИВАЕТ ЯНДЕКС */
+.contact-box iframe { 
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100% !important; 
+    height: 100% !important; 
+    border: none; 
+}
+
+/* --- ФИКС ДЛЯ ОТЗЫВОВ (Белый фон для читаемости) --- */
+.reviews-wrapper {
+    background: #ffffff; 
+}
+/* --- БЛОК СВЯЗИ --- */
+.contact-section {
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+    background: #252525;
+    border-radius: 25px;
+    border: 1px solid #333;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.phone-number {
+    display: block;
+    font-size: 24px;
+    color: #ffca28;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Телеграм */
+.tg-btn {
+    background: #24A1DE;
+    color: white;
+}
+
+/* ВКонтакте */
+.vk-btn {
+    background: #0077FF;
+    color: white;
+}
+
+.social-btn:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.2);
+}
+
+.social-btn i {
+    font-size: 18px;
+}
+
+/* --- МОДАЛЬНОЕ ОКНО (ФИКС ФОТО НА ВЕСЬ ЭКРАН) --- */
+.modal { 
+    display: none; position: fixed; z-index: 9999; top: 0; left: 0; 
+    width: 100%; height: 100%; background: rgba(0,0,0,0.9); 
+    justify-content: center; align-items: center; cursor: pointer;
+}
+.modal-content { 
+    max-width: 90%; 
+    max-height: 85vh; 
+    object-fit: contain; 
+    border-radius: 10px; 
+}
+
+/* МОБИЛЬНАЯ ВЕРСИЯ */
+@media (max-width: 768px) {
+    .grid-4 { grid-template-columns: 1fr; }
+    .nav-item { font-size: 9px; }
+    .nav-logo { font-size: 12px; }
+}
